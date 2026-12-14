@@ -1,4 +1,4 @@
-#define MASTER_RIGHT
+#define MASTER_LEFT
 
 #define COMBO_TERM 50
 
